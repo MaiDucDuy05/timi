@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#1b1c19",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e4e2dd",
+                    "on-primary-container": "#704700",
+                    "outline": "#847463",
+                    "inverse-primary": "#ffb95a",
+                    "on-secondary-container": "#006f67",
+                    "surface-container-low": "#f5f3ee",
+                    "surface-bright": "#fbf9f4",
+                    "secondary-fixed-dim": "#71d7cd",
+                    "on-background": "#1b1c19",
+                    "tertiary-fixed": "#cbe6ff",
+                    "inverse-on-surface": "#f2f1ec",
+                    "surface-container-high": "#eae8e3",
+                    "on-primary-fixed": "#2a1800",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#845400",
+                    "on-surface-variant": "#524535",
+                    "primary-fixed-dim": "#ffb95a",
+                    "outline-variant": "#d6c3b0",
+                    "primary-container": "#ffb347",
+                    "tertiary-container": "#8ec8f7",
+                    "surface": "#fbf9f4",
+                    "tertiary": "#21638d",
+                    "primary-fixed": "#ffddb6",
+                    "error": "#ba1a1a",
+                    "background": "#fbf9f4",
+                    "primary": "#845400",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#30312e",
+                    "on-secondary-fixed": "#00201d",
+                    "surface-dim": "#dbdad5",
+                    "secondary": "#006a63",
+                    "surface-container": "#f0eee9",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#00504a",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#001e30",
+                    "secondary-fixed": "#8ef4e9",
+                    "surface-variant": "#e4e2dd",
+                    "on-tertiary-container": "#04547d",
+                    "on-tertiary-fixed-variant": "#004b71",
+                    "tertiary-fixed-dim": "#93cdfc",
+                    "secondary-container": "#8bf1e6",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#643f00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "24px",
+                    "xl": "80px",
+                    "sm": "12px",
+                    "lg": "48px",
+                    "xs": "4px",
+                    "container-max": "1280px",
+                    "base": "8px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "h3": ["Plus Jakarta Sans"],
+                    "h1": ["Plus Jakarta Sans"],
+                    "h2": ["Plus Jakarta Sans"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-auto-rows: 10px;
+        }
+        .masonry-item {
+            grid-row-end: span 26;
+        }
+        .masonry-item-tall {
+            grid-row-end: span 40;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 z-50 w-full bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-[0_4px_20px_-2px_rgba(0,106,99,0.08)]">
+<nav class="flex justify-between items-center w-full px-lg py-md max-w-container-max mx-auto">
+<a class="font-h3 text-h3 text-primary dark:text-primary-fixed tracking-tight" href="./index.html">Tỉ Mỉ</a>
+<div class="hidden md:flex items-center gap-lg">
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-md text-label-md" href="./t_m_creative_marketplace_1.html">Khám phá</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_explore_artisans.html">Nghệ nhân</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_create_custom_request.html">Cách hoạt động</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Câu chuyện</a>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden lg:flex items-center bg-surface-container-high px-md py-xs rounded-full border border-outline-variant/30">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-md w-48" placeholder="Tìm kiếm tác phẩm..." type="text"/>
+</div>
+<div class="flex items-center gap-sm">
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_artisan_dashboard.html">notifications</a>
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_chat_negotiation.html">chat</a>
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_artisan_profile.html">account_circle</a>
+</div>
+</div>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-xl px-lg overflow-hidden">
+<div class="max-w-container-max mx-auto grid lg:grid-cols-2 gap-xl items-center">
+<div class="z-10">
+<span class="inline-block px-md py-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-md mb-md">Sáng tạo không giới hạn</span>
+<h1 class="font-h1 text-h1 text-on-surface mb-md">Biến ý tưởng của bạn thành tác phẩm độc bản</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg max-w-xl">
+                    Kết nối bạn với nghệ nhân tài năng trên toàn quốc để hiện thực hóa những món đồ mang đậm dấu ấn cá nhân.
+                </p>
+<div class="flex flex-wrap gap-md">
+<a class="bg-primary-container text-on-primary-container px-lg py-md rounded-xl font-label-md shadow-sm hover:shadow-md transition-all active:scale-95" href="./t_m_create_custom_request.html">Đăng yêu cầu custom</a>
+<a class="border border-secondary text-secondary px-lg py-md rounded-xl font-label-md hover:bg-secondary-container transition-all active:scale-95" href="./t_m_explore_artisans.html">Khám phá nghệ nhân</a>
+</div>
+</div>
+<div class="relative grid grid-cols-2 gap-md">
+<div class="space-y-md pt-lg">
+<div class="rounded-[32px] overflow-hidden shadow-lg transform -rotate-3">
+<img alt="Hand-painted sneakers" class="w-full h-64 object-cover" data-alt="A pair of white leather sneakers meticulously hand-painted with intricate Japanese wave patterns and koi fish in vibrant blues and oranges. The shoes are staged in a bright, minimalist studio with soft, natural lighting that emphasizes the fine brushstrokes and rich pigments. The aesthetic is clean and premium, reflecting high-end craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTERS67-HrJSurLl6pmxs2GjXdv3vq6fqzAM0ak_Pqe_gFCZBAFWFD-JKEZl-d48LpddOkfvTZa2N0NwHyb-8d5_XYgEs7gqsoFK836AAdhk7RHM4WMXXHDDU7hegyUXoqaPKyRDuQm-BgBUCuPehK7si8zgLZFOefy_s4GLD4HECVFNBzuDQvYhmKOdHIPc_JTHw9vZrB7f1K-k_IzzA_FzD6kS1ghh_DGYU8QNWRT13PHS5NKad3KIukETxnvxLTyiA8_wx-6w"/>
+</div>
+<div class="rounded-[32px] overflow-hidden shadow-lg transform rotate-2">
+<img alt="Upcycled denim" class="w-full h-80 object-cover" data-alt="A close-up shot of a vintage denim jacket being transformed through upcycling with colorful floral embroidery and sashiko stitching. The fabric is a worn indigo blue, providing a textured backdrop for the bright silk threads. The lighting is warm and directional, casting soft shadows that highlight the three-dimensional nature of the hand-stitched artistry in a creative workshop setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACcxcU--Ae4BBFBe4QAuoMZRD1Z-5OT5_Af1NL6QkayzwzfYF8ddjfYFKCby-gjMnm2oLWkaZgYdht4GOaf-kCoquGGH8k0PytLP1qFuDz8ExAk66hEOpSZZYOo5X_yGpXsUqOPM_lXFUbipBIVeEc3wvl87AvGLll2vyeuOaBrVpaKvkAdNLPlhnZ0DrFd1-k8PTpubpx-PlNUSOy3_ZZfC1fDiEUW8cJ57v8-XE7M-bmXTudD97IPI6PLMpnL1F0swGbvoQutw"/>
+</div>
+</div>
+<div class="space-y-md">
+<div class="rounded-[32px] overflow-hidden shadow-lg transform rotate-3">
+<img alt="Custom leatherwork" class="w-full h-80 object-cover" data-alt="Handcrafted leather wallet with personalized hand-stamped initials and meticulous edge painting in a deep teal color. The leather has a premium, matte texture in a natural tan shade. It is displayed on a clean beige surface with artisanal tools like a bone folder and waxed thread nearby, creating an atmosphere of intentional, high-quality design and professional craft." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDobPeLfNIW74b1UBCjBHW_NvC_dybRICzNGpNyONn5JA0HGy17VjlYIcxCSRe67Ki0SMlvDCHQPhnYAo9tnS23nPlkJQ1stxBVYBEd4k652h7VnVJyu-2V9T9aCE1ZMIaljJHnGucuE6r3LSLt7zJKwQj9a_mPOzQTamsLN6Nw8YL7nTZhgZNMgsPtgVAyFFZ4L9EaOt21nlBGMHK6tkmrvZOmJaWuNEsJS5lj6LYG2NVrY0DG3fE-1YJJ9uRFgzMo_luhOam8nQ"/>
+</div>
+<div class="rounded-[32px] overflow-hidden shadow-lg transform -rotate-2">
+<img alt="Artistic workshop" class="w-full h-64 object-cover" data-alt="A brightly lit artisan workshop filled with creative energy, showing a clean workbench with various paints, brushes, and a partially customized object. The color palette is warm neutrals and soft pastels, with natural light streaming through a large window. The mood is one of focused creativity and professional dedication, perfectly capturing the essence of an intentional maker space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvFAWv2OgitbfFKfAXvd9gP3j5oTkuvWciBcE7CJJPOhx0vtKa8OcdbEF6I06SKd6SWqnaZ5zqfjO9dEG2o4H2kPv6bBkDL9LUCJ1rirzLvf6nRWCqekhREEorcslpSq7Rz0F-pYQtYrg6skZ9y_wkrfVTzmQsQRUcHnIGDjEAK6_n_mwd_WKIyo0YNQZc3Kr-oYuRCxgxhhxzf7k_XnXslG9BW54SFbgdawtamt8IyHsxYJrWzeQ3CsvOkX4McK5X-aB95gJU8w"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="py-xl bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-lg">
+<div class="text-center mb-xl">
+<h2 class="font-h2 text-h2 mb-md">Quy trình đơn giản</h2>
+<p class="text-on-surface-variant max-w-lg mx-auto">Chúng tôi giúp việc sở hữu một tác phẩm nghệ thuật cá nhân hóa trở nên dễ dàng và an toàn hơn bao giờ hết.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-xl">
+<div class="flex flex-col items-center text-center group">
+<div class="w-20 h-20 rounded-full bg-primary-fixed flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-[40px]">upload_file</span>
+</div>
+<h3 class="font-h3 text-h3 mb-sm">Gửi ý tưởng</h3>
+<p class="text-on-surface-variant">Mô tả sản phẩm bạn muốn custom, đính kèm hình ảnh tham khảo và ngân sách dự kiến.</p>
+</div>
+<div class="flex flex-col items-center text-center group">
+<div class="w-20 h-20 rounded-full bg-secondary-fixed flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary text-[40px]">request_quote</span>
+</div>
+<h3 class="font-h3 text-h3 mb-sm">Nhận báo giá</h3>
+<p class="text-on-surface-variant">Các nghệ nhân phù hợp sẽ gửi đề xuất và báo giá. Bạn có thể trao đổi trực tiếp để thống nhất chi tiết.</p>
+</div>
+<div class="flex flex-col items-center text-center group">
+<div class="w-20 h-20 rounded-full bg-tertiary-fixed flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-tertiary text-[40px]">handyman</span>
+</div>
+<h3 class="font-h3 text-h3 mb-sm">Nhận tác phẩm</h3>
+<p class="text-on-surface-variant">Theo dõi tiến độ thực hiện và nhận tác phẩm độc bản được giao tận tay với bảo hiểm vận chuyển.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Artisans -->
+<section class="py-xl">
+<div class="max-w-container-max mx-auto px-lg">
+<div class="flex justify-between items-end mb-xl">
+<div>
+<h2 class="font-h2 text-h2 mb-sm">Nghệ nhân tiêu biểu</h2>
+<p class="text-on-surface-variant">Những đôi bàn tay tài hoa đứng sau những tuyệt phẩm.</p>
+</div>
+<a class="text-primary font-label-md flex items-center gap-xs hover:gap-sm transition-all" href="./t_m_explore_artisans.html">
+                    Xem tất cả <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Artisan Card 1 -->
+<div class="glass-card rounded-[24px] p-md group relative overflow-hidden transition-all hover:shadow-xl hover:-translate-y-1">
+<div class="flex items-center gap-md mb-md">
+<div class="w-16 h-16 rounded-full border-2 border-primary-container p-0.5">
+<img alt="Artisan" class="w-full h-full object-cover rounded-full" data-alt="Portrait of a female artisan in her 30s with a warm, confident smile, wearing a paint-splattered apron in a bright, modern studio. The lighting is soft and diffused, highlighting her creative character. The background is a blurred artistic space with canvases and organized craft supplies, reflecting a professional and high-quality creative environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd0hju0YgV-QV1XYVpUur4LQDGSUoIvGTWbRgeJn4xGqBy8_Fgm1JSIX3702KazxQkZLPtfLNMloH3tX1bZO9C_vtN3Fs34hAiXEV5C6aAMGGxhb0AT9I-0_JQ4JK75fNcD_XPRTbI2vGgJ2soO3h9nKhChgbqVRhDIQhX2LlstBC5SEb-KPvAGkoXFptsFCS0vL3VL75p2IemDzLRIngS_wHmcdpYt_CdXftts1-mP3U6JnFbdpoSkKU_xraOd9yl3xDNhbvo-w"/>
+</div>
+<div>
+<h4 class="font-label-md text-lg">Minh Anh</h4>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-md">4.9 (120 reviews)</span>
+</div>
+</div>
+</div>
+<div class="flex gap-xs mb-md">
+<span class="px-sm py-1 rounded-full bg-secondary-container text-on-secondary-container text-[12px] font-label-md">Vẽ Sneakers</span>
+<span class="px-sm py-1 rounded-full bg-primary-fixed text-on-primary-fixed text-[12px] font-label-md">Graphic Art</span>
+</div>
+<div class="grid grid-cols-3 gap-xs rounded-xl overflow-hidden mb-md">
+<img alt="Work 1" class="w-full h-20 object-cover" data-alt="A close-up preview of a hand-painted sneaker showcasing vibrant neon colors and sharp geometric designs. The lighting is high-key and modern, emphasizing the crisp edges and professional finish of the customization. Part of an artisan's portfolio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWYe-FbiTJyhOEZSqeFZEfuHZm9YBjNPVqjgVZOcihoku2hzIhWI-2SNEBhaF35-4BDu66KeYYRdRV0BeBuI46zorln50GdZei9dN8CN1Cd1h4fhK9EueRCI0_CwMQbnS83RhZ0a7plTME2_ENOdTcS3gXecxT1-sOW5qgnp6oC-pDwK0wML1WKI0bgCUlDD1g2OXPUNBVxXilSXC1o3QxbAvl14o7DDpwI6eEl05DeDFR_kzkfOxozO3HNk9pGWmuGF6eK4lCwg"/>
+<img alt="Work 2" class="w-full h-20 object-cover" data-alt="Detail of a customized sneaker featuring delicate floral patterns in soft pastel tones. The aesthetic is ethereal and artistic, photographed in a well-lit studio environment that highlights the fine textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv0BndOTZYzTJ_eq6bLwufSiIWqV31DLkWAKj1-_8vSJ_r73bsgRIvBFE_oZo37fnjPAtDOzSPaleRIUVqpuMLX1jEnXWaRrr-ClOImTVzy2kD5FEDAXXnK5LvVAlf1Yp7ebNeaUosO9FY0dmEiKLXFmUv0iuHTGjDa5_z4-eyrt_B7c-7Q9rKVnAbTPxnXGRyKTbdujlsmnQx5pvNIg5ay3h7kIQuYXPtkCOFvXlOHE-jAHMnhwTY-eawSIadVQPJTyzHJPPKgg"/>
+<img alt="Work 3" class="w-full h-20 object-cover" data-alt="An artistic shot of a paint palette next to a customized shoe, showing the process of creation. The colors are rich and vibrant, staged in a clean, professional workspace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4WI5EsVdDbVE-LnW90inMkS5t1njFpOSTWDLGF7xuBCP9dQMh9r1-qQEnasmFdzrb5im1VYnc9Tn_J8NhQJmUrTpZAUBjjYandG9df7C4ros7oq-MnR7gxAkNbHtRzm_Jn4leMKcGxx6Y6CVFqSYVkS-LjqlO4r4zyfDCN02LkfX1bgoCwtj-4xkn29N4X45rsxrcuUC6WAwh0Jflm8lESWv8r9hn5zjM5Ef-rtxd5V2IRCNrLQ1FcIRaXBLQlLBiZ5cfe-Aj2Q"/>
+</div>
+<a class="w-full py-sm rounded-xl bg-surface-container-high text-on-surface font-label-md group-hover:bg-primary group-hover:text-white transition-all text-center block" href="./t_m_artisan_profile.html">View profile</a>
+</div>
+<!-- Artisan Card 2 -->
+<div class="glass-card rounded-[24px] p-md group relative overflow-hidden transition-all hover:shadow-xl hover:-translate-y-1">
+<div class="flex items-center gap-md mb-md">
+<div class="w-16 h-16 rounded-full border-2 border-primary-container p-0.5">
+<img alt="Artisan" class="w-full h-full object-cover rounded-full" data-alt="A focused male artisan with glasses, working meticulously on a leather piece in a sunlit workshop. He wears a clean linen shirt, suggesting a sophisticated and intentional approach to his craft. The background is filled with high-quality leather rolls and traditional hand tools, creating an atmosphere of authentic craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgx8ZvhftlFFQCZb4Ie95HltNnrlbZvIuA8sD2y_9Dymdd8WjFoLdzKs1wNeIM09oAfonx0hdrHpptjDOO6-66sF9PUtI3_KslJD-xVoL_xH0047SE-vDO80v-K845JofRb-A2gP9hB-g1n9gXPYrGlHeLGcIQOVDY-PzrUVRwcje7d5TqrmCMHmO-D5VpKwaVStcNKdZr8q6zgEzoziOi4ysG7Jj6nln_GEqIf4Q2gvFyAIlQ3FyXBXMax3qr1CFUtBZ2SdrfFQ"/>
+</div>
+<div>
+<h4 class="font-label-md text-lg">Quốc Bảo</h4>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-md">5.0 (85 reviews)</span>
+</div>
+</div>
+</div>
+<div class="flex gap-xs mb-md">
+<span class="px-sm py-1 rounded-full bg-secondary-container text-on-secondary-container text-[12px] font-label-md">Đồ da thủ công</span>
+<span class="px-sm py-1 rounded-full bg-primary-fixed text-on-primary-fixed text-[12px] font-label-md">Khắc tên</span>
+</div>
+<div class="grid grid-cols-3 gap-xs rounded-xl overflow-hidden mb-md">
+<img alt="Work 1" class="w-full h-20 object-cover" data-alt="Close-up of a hand-stitched leather bag with impeccable burnished edges and elegant brass hardware. The leather is a rich mahogany color with a soft sheen, photographed in a premium lifestyle setting with warm, ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkesFNT6NX0_GjNMMf5bF4KjrtERwiTeGl1nciokO0_FjuPy4RuzOomCnd6mccdz5e9ehsrIDapCZY0sPmhplvJFq2xF6Bh86cPQ4vUXScT7SRdh7V3p0aJQLUftQ2Cftd_FuG1UwAuvWC4o8CEfnPp0xqf8eHgCtvvK3g2I3Rj6BN4aFaxDNFs9ZMwXCBYX7gaY_nUEMtcWc_XAFYdI3KCzPVpgcQfPYpio5MdzgFVQUvmJsamGdrejjyNPhLlTZPRTS3FJ3Qpw"/>
+<img alt="Work 2" class="w-full h-20 object-cover" data-alt="A collection of handmade leather wallets in various natural tones, displayed on a clean wooden surface. The lighting is soft and natural, emphasizing the organic texture and high-quality finish of the products." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz02fGP1h1MQJ7OOCxQAxR53wEmvGdDvla5HqT6M2scE2tpK7NobPHeqUhHsyvnk7Tqt4wSYnSvJ9HO-JVKSRUf1FrnUNAeu8qQIsbjrtyD_vlxDx0BolHGWpcaMsbNIxfHnswJKye6d5tlAwtkR62_4Rx2qwj6QcUc3sISXkTNRg1q35UhnD8ioqihghHZNr_Z1sB0iE0b_pUaSyGgvft-FtQ11tnSCTkLPfGFJbzOPzdqtJawCV7AZ9TUEmB3GQ8EtiZNnNLvg"/>
+<img alt="Work 3" class="w-full h-20 object-cover" data-alt="Detail of a leather artisan's hand using a stitching pony and needles to create a perfect saddle stitch. The image captures the focus and precision involved in high-end leatherwork." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHeh5jQhohzW6ciHSvm3LOPZt-5gwN9_VWMw2WfsTfKIXKpQjepXxlL517jpLrAQMPaIwzf_a74Dgjt8QfCy1_s39Y32FTlPyTYyWN_EIvA-kHXJL71tkgcHz91z9Tus8rnsI2WviUQMiKzWaHiXE_KeRVWpxAKHlqWhl6avttmlkYvIJTJ6oI9pV15dQYlSZpdIIkiMMG-3fbky64ienzWVHVF1185wjbMC6nH_DzfKSVEX_uCjdAcAcWKfzgAw3fUaZQrrvE8g"/>
+</div>
+<a class="w-full py-sm rounded-xl bg-surface-container-high text-on-surface font-label-md group-hover:bg-primary group-hover:text-white transition-all text-center block" href="./t_m_artisan_profile.html">View profile</a>
+</div>
+<!-- Artisan Card 3 -->
+<div class="glass-card rounded-[24px] p-md group relative overflow-hidden transition-all hover:shadow-xl hover:-translate-y-1">
+<div class="flex items-center gap-md mb-md">
+<div class="w-16 h-16 rounded-full border-2 border-primary-container p-0.5">
+<img alt="Artisan" class="w-full h-full object-cover rounded-full" data-alt="Portrait of a young woman artisan with a creative and approachable look, holding a customized denim piece. She is in a bright, airy studio with hanging textiles and thread spools in the background. The lighting is soft and optimistic, perfectly reflecting the brand's aesthetic of discovery and creative inspiration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlEagoCBaac933UuYNyiu2_FpPm8tRJyfbFMYkobhgJAEfM8jj6vRs0PZnQAJEHDVaOtFsR_Ht24g_4n-CEAuv_WJat2cp4sXezMaJf_gofpxktXb_zGbeiWX3WdshbB6u0f7Zoevtg2ij9Qj__15i07GXorAVnB5-EhjM-EDBOSW379b6N0VL4TWh8_4uginKhO8E3oYKf-f0Ha0HBw_cpcMpV1VhjaRmU8bn8t7MApc05Xk0V_eIiV_me0noC3GO51yma3Ed2Q"/>
+</div>
+<div>
+<h4 class="font-label-md text-lg">Linh Chi</h4>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-md">4.8 (215 reviews)</span>
+</div>
+</div>
+</div>
+<div class="flex gap-xs mb-md">
+<span class="px-sm py-1 rounded-full bg-secondary-container text-on-secondary-container text-[12px] font-label-md">Upcycle Denim</span>
+<span class="px-sm py-1 rounded-full bg-primary-fixed text-on-primary-fixed text-[12px] font-label-md">Thêu tay</span>
+</div>
+<div class="grid grid-cols-3 gap-xs rounded-xl overflow-hidden mb-md">
+<img alt="Work 1" class="w-full h-20 object-cover" data-alt="Close-up of a denim pocket featuring a complex hand-embroidered landscape with miniature details. The threads are vibrant and the stitching is incredibly precise, showcasing an exceptional level of artistic skill in textile customization." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQeOBLYthawE5vcbh0pqnFIFYH7nsMHnXheEO1DniB3qsDnMqVCR7zeZ0mNBSWM5aJwvALUrdmPpUpYryXcd1ns48plL2D4Ob4Iyw_ydNq9FdTj5byJcBDFW8AN_Qk2RBW5GygQWMl1F2xVQ_Txiwiknd31ZYf_5tG_D_vOXTY9jZ9gs_gL6aSXqFFLsTVlYGZVHz4TXiK4QdjWu4ECIWFRnNTUKJI-Ul8YHZs8awZTtAfLuBoqZFwSgyxOMefdMYOU0yu-9rlAg"/>
+<img alt="Work 2" class="w-full h-20 object-cover" data-alt="A pair of upcycled denim jeans with artistic patchwork and decorative sashiko repairs. The composition is modern and editorial, with soft lighting that emphasizes the mix of textures and artisanal quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQrJMi46AKtL6XRf82CQ1IgZHsW4GfLm60WaRIHgl0kiLMrjn5st0j2ykVd9i2O1oWwdm5ICW8edhgNx_orlIm27VZZ6KxlCzx2Vy1vp55HQIrj8kUKaNUJmjcapJPQ2v2zWP8dM0_YYYui_FI_n6juLEjq43F3GjaH2RK0RRUVpijnI5h-o_JWTfa0AODLs9r7XF4LIukWOYeSjf14N6BHubnWPpSK_P23Glgg1lZWxJvPTMeCbnmK3QEvlX04XNUe8YF_-8kJA"/>
+<img alt="Work 3" class="w-full h-20 object-cover" data-alt="Artistic flat lay of various colored embroidery silks and specialized needles on a clean textile surface. The shot represents the meticulous preparation and material choice of a textile artisan." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjIc-LJzwx-9D-xiCictkK8JJigvdQ0ZQ7GlEGvmpZK7FnZH42mWFNcZptxYXaL1MBOI1vEzfxo1xUVRDDcoCkRnj65kRTREcVWKFsq0rtemULT0WJ0fMncF3c0MRgsdbciyKcr2QoOlfJovVk7tp2UkKgO87Vf94njlZAXdca6-BiNuCBgkmzmxTqajHL67mCAOCKIFkaSZiRbmW10l-sCBhJq-YAkmWrK2o5yJ0wETlaY4BcKR61RRC6KxZwszoVh7cLG4U-Ww"/>
+</div>
+<a class="w-full py-sm rounded-xl bg-surface-container-high text-on-surface font-label-md group-hover:bg-primary group-hover:text-white transition-all text-center block" href="./t_m_artisan_profile.html">View profile</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Showcase (Masonry) -->
+<section class="py-xl bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-lg">
+<div class="text-center mb-xl">
+<h2 class="font-h2 text-h2 mb-md">Cảm hứng từ những dự án đã hoàn thiện</h2>
+<p class="text-on-surface-variant">Chiêm ngưỡng hành trình biến đổi từ món đồ cũ thành tác phẩm nghệ thuật.</p>
+</div>
+<div class="masonry-grid gap-md">
+<!-- Portfolio Item 1 -->
+<div class="masonry-item-tall group relative overflow-hidden rounded-[32px] bg-white shadow-sm hover:shadow-lg transition-all">
+<img alt="Before After" class="w-full h-full object-cover" data-alt="A split-screen comparison showing a plain, worn pair of sneakers on the left and the same sneakers transformed into a vibrant work of art with cosmic galaxy painting on the right. The lighting is studio-quality, highlighting the dramatic transformation and the artisan's attention to detail. Part of a portfolio showcase." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBo3tlLe-yz-yJLdyQf_xBLf0sNrXpCzveGxA9nj9k2M_8S9tv8nJhl1QE0J92TAH4i1AHucybiQVfF2_CDSzYX-W2TEUOc8d-HsOtDewx41qG9vMTCcwjpB5ECS6-i0Emfb80pAPYOtjQnnZISVDaR_Xj8IpkB3D4BAfl3z7qShJ036SFnR8J93fPkjwOYLVvEj_SryKNOyqyWYKRvjpL3hkedpQOUF5XDXtPDOyh_8JOCmiUiYlkOCxJGKb2ahVw4RJtVKi5Bpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-md">
+<h5 class="text-white font-label-md text-lg">Galaxy Sneakers Transformation</h5>
+<p class="text-white/80 text-sm">Thực hiện bởi Minh Anh</p>
+</div>
+</div>
+<!-- Portfolio Item 2 -->
+<div class="masonry-item group relative overflow-hidden rounded-[32px] bg-white shadow-sm hover:shadow-lg transition-all">
+<img alt="Denim Jacket" class="w-full h-full object-cover" data-alt="An upcycled denim jacket featuring a large, hand-painted portrait on the back. The style is modern and expressive, with bold strokes and a sophisticated color palette. The jacket is displayed on a minimalist wooden hanger against a clean white wall, creating an editorial, gallery-like feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBay8Z4TnfApfiYat4jqGADbcR9RUOSfa6EA9p5oSCyfsJMr9MfOgJQucmFe3JWZt3vyg4aTjAcEuKjEMVJ97X1XGSEV8LUsmBSoTD8gusAjhiqffE5PFHNqynC2-1IFPvgu1RvDvHlxVcaAXfSSQBbSVDdWsq8yygemKvZ4bpZIFrEzIiycVinArZBeSmjkhb4XMzMRvZnAofV46mo6SXl1qhTXHL4h5UXjcFuLl_7_VcV5ftp6zPRefFm1WpOmXgLvr6co685FQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-md">
+<h5 class="text-white font-label-md text-lg">Portrait Denim Art</h5>
+<p class="text-white/80 text-sm">Thực hiện bởi Linh Chi</p>
+</div>
+</div>
+<!-- Portfolio Item 3 -->
+<div class="masonry-item-tall group relative overflow-hidden rounded-[32px] bg-white shadow-sm hover:shadow-lg transition-all">
+<img alt="Leather Bag" class="w-full h-full object-cover" data-alt="A custom-carved leather messenger bag featuring intricate floral scrollwork and hand-applied patina. The bag is shown in a professional studio setting with directional lighting that emphasizes the depth of the carving and the rich, multi-toned leather finish. A masterpiece of traditional leathercraft." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtEngewdO_J3gNj4U31YTxcrT_v4-UQ7Pof8WXc_vCkQYHc31KaIy_WYCtwKCPVGToUsLYO05B9d3H4WMJoEVK_pdABveY4pk-cpFpU-UDp022YoPN0ym5HjjuCxfwWVAjEb4tBpAs-A84Jhmkx1GN7-BaHKLuTc9eLobnGUigrJjzbn_LhNEtC-JJcCzrQuyn8Uej-yKdOveuLN9ZbURKaIfXeSm6YCfT0sB5IBUGwteN5Anq2Pw-XbKcpeRmfWW8QaQZKpKq7w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-md">
+<h5 class="text-white font-label-md text-lg">Hand-Carved Leather Bag</h5>
+<p class="text-white/80 text-sm">Thực hiện bởi Quốc Bảo</p>
+</div>
+</div>
+<!-- Portfolio Item 4 -->
+<div class="masonry-item group relative overflow-hidden rounded-[32px] bg-white shadow-sm hover:shadow-lg transition-all">
+<img alt="Custom Watch Strap" class="w-full h-full object-cover" data-alt="A high-end custom watch strap made from premium exotic leather, featuring meticulous hand-stitching in a contrasting thread. The strap is paired with a vintage timepiece and photographed on a dark, textured slate surface with professional lighting, evoking a sense of luxury and timeless craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNk9pHPHqieY3uOjwhRaJ9OO2-t6WuRC4kwDLgwYwMnAI0CavJRJmpo0Kaj8c1KksvwveeYDEYHoE1R5OaGq4Ktux1P38VMe0avjzp_iYKPOpxIsoXnnnTAUt6PBHIdXUu0wTcKP34iDwlyFWxVe2pHmPLOOeKJXMEETzEiylx-kehtjYSi3pXRkLM0f0Jh-jEkwz4Mbd2AzaJX_cTBmoPNXPUFPyZGOOZEQ0OPnLnLHSwMogwT4TPfT4x7E_1dUxSEUP3AgdrtA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-md">
+<h5 class="text-white font-label-md text-lg">Exotic Leather Watch Strap</h5>
+<p class="text-white/80 text-sm">Thực hiện bởi Quốc Bảo</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust & Safety -->
+<section class="py-xl">
+<div class="max-w-container-max mx-auto px-lg">
+<div class="bg-secondary-container/20 rounded-[40px] p-xl flex flex-wrap justify-around gap-xl items-center border border-secondary-container/30">
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[32px]">verified_user</span>
+</div>
+<div>
+<h4 class="font-label-md text-lg">Thanh toán ký quỹ</h4>
+<p class="text-on-surface-variant text-sm">Tiền chỉ được chuyển khi bạn hài lòng.</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[32px]">reviews</span>
+</div>
+<div>
+<h4 class="font-label-md text-lg">Đánh giá xác thực</h4>
+<p class="text-on-surface-variant text-sm">100% đánh giá từ khách hàng thật.</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[32px]">local_shipping</span>
+</div>
+<div>
+<h4 class="font-label-md text-lg">Giao hàng bảo hiểm</h4>
+<p class="text-on-surface-variant text-sm">Đảm bảo an toàn tuyệt đối cho tác phẩm.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-xl bg-surface">
+<div class="max-w-container-max mx-auto px-lg">
+<div class="text-center mb-xl">
+<h2 class="font-h2 text-h2 mb-md">Khách hàng nói gì về Tỉ Mỉ</h2>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-md">
+<div class="glass-card p-xl rounded-[32px] flex flex-col gap-md">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant">"Thật tuyệt vời khi thấy đôi giày cũ của mình được hồi sinh với một diện mạo hoàn toàn mới. Nghệ nhân rất nhiệt tình và chuyên nghiệp."</p>
+<div class="flex items-center gap-sm mt-auto">
+<img alt="Customer" class="w-10 h-10 rounded-full object-cover" data-alt="Avatar of a satisfied male customer in his 20s, looking happy and genuine. The photo is well-lit and professionally taken, matching the clean and trustworthy aesthetic of the marketplace testimonials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaK7X93OqXqqQkBFartr-fMS0IOo-LTuitx7RegHnz89Go0ybYSUFPQYxR1kW9ncy2NqNoI-rJRyVn54GpUZSE55fMdN8i_sqf_w1Bx66r4X9PVzfm-IBlxmo1_omRDExZFnH1r9mhK4f2BqORTEC_9S98Bbc_qiolqrVje-YBt8LSTFexAUZOwdW2V_vzkkmvVKvISEQsSMqMCsdbhuAnJIdR-8TN54G_YCUygbE7jaOQ3QLiI6M0OS4dK2VSaHxN9K-gyUqyiw"/>
+<div>
+<p class="font-label-md">Hoàng Nam</p>
+<p class="text-xs text-on-surface-variant">Hà Nội</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-xl rounded-[32px] flex flex-col gap-md">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant">"Tôi đã đặt một chiếc ví da khắc tên làm quà tặng. Từng đường kim mũi chỉ đều rất tỉ mỉ đúng như cái tên của nền tảng này."</p>
+<div class="flex items-center gap-sm mt-auto">
+<img alt="Customer" class="w-10 h-10 rounded-full object-cover" data-alt="Avatar of a stylish female customer smiling gently at the camera. The background is a soft, warm neutral color, and the lighting is flattering and high-quality, representing a trust-building testimonial image." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAu6GNzJJolHa91mBvMEovdhJwwRDCIG57LoO0C0SZkYp8YaJ8AX_0ei-RLALXmrM1cZXOvbHq_AgB8wfOvkr_KPW2aaTFnUkcNtKzfnYbPZPF00_U-SesEH8dvfp8vcMRaI4NeI2fvZsYNSmR9W20kzQMuaISJxYshmJTopiKKZYRuH4Awt8RDb62hRdeYR_xDLwlB8NUwwjCr8pxAqpXG6IPhQF_fUVK4Omhv7E_wzznVfixy2XOjTPVOo-46UftWPOttIz6hiQ"/>
+<div>
+<p class="font-label-md">Mai Phương</p>
+<p class="text-xs text-on-surface-variant">TP. Hồ Chí Minh</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-xl rounded-[32px] flex flex-col gap-md">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant">"Quy trình thanh toán ký quỹ giúp tôi hoàn toàn yên tâm khi đặt các dự án giá trị cao. Dịch vụ khách hàng cũng rất chu đáo."</p>
+<div class="flex items-center gap-sm mt-auto">
+<img alt="Customer" class="w-10 h-10 rounded-full object-cover" data-alt="Avatar of a male customer with a friendly and professional appearance. The lighting is bright and clear, emphasizing transparency and trust within the creative marketplace ecosystem." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcxh1QJmo6geu9Tb6HDZGOxIaMGKBkAHzGAM_HWgioEDgWucXCWdMMvvO_uCUdYc4pNqxjAaGV5X-Z1WttFXAn0uQs8Bm7AlYrgg0zj_v06-b3vL4RoCZyTXfE7q98qKVhcrgqw79KVjJCCF8uZToCT1CqwED9LOEp7wJ7K79N0cWxEBtTN6I8jxLfW2hq132S_WVu7d7CE1HIPncAqGJB_4afDlWpz14eATEHwPqrTUd7Bn_2nUVHHfofSz15jmdzZs_WrExihA"/>
+<div>
+<p class="font-label-md">Anh Tuấn</p>
+<p class="text-xs text-on-surface-variant">Đà Nẵng</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-xl px-lg">
+<div class="max-w-container-max mx-auto relative rounded-[48px] overflow-hidden bg-primary py-xl text-center">
+<div class="absolute inset-0 z-0 opacity-20">
+<img alt="Artistic background" class="w-full h-full object-cover" data-alt="An abstract, high-resolution artistic background featuring soft washes of watercolor in earthy tones and subtle metallic accents. The style is sophisticated and evocative of creative potential, designed to sit behind call-to-action text in a modern UI. The mood is inspiring and premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqCFIFtCb3lihSoIBJfcfsXqTcP7R7wRJuG9etJRYRpaQnxDyzSvH2I7r7Ou9w6FeTT8BsDdTqVGx_D2orvaAbHMbbnXew_gu4wn90TOueNjLGsG1-aLoFXFjyluWFlFeAW7OlxUb75s3WHqVvdKxZElfOM0-kMmkcTU7s4tslml2GmGnUq5rtsWIVb57HuB_lBxwrqvkgUi0dxwnExNzA4KpJnbcwibt3eZS0EXFbhMJyCFvRdmikrbotWRD-AIdUqoOfjQYGXQ"/>
+</div>
+<div class="relative z-10 px-md">
+<h2 class="font-h1 text-h1 text-white mb-md">Bắt đầu dự án custom của bạn ngay hôm nay</h2>
+<p class="text-white/90 text-body-lg mb-xl max-w-2xl mx-auto">Kết nối với hàng nghìn nghệ nhân để biến giấc mơ sáng tạo của bạn thành hiện thực.</p>
+<button class="bg-white text-primary px-xl py-md rounded-2xl font-h3 hover:bg-primary-fixed transition-all shadow-xl active:scale-95">Đăng yêu cầu ngay</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-lg py-xl">
+<div class="flex flex-col md:flex-row justify-between items-start gap-xl mb-xl">
+<div class="max-w-xs">
+<div class="font-h2 text-h2 text-primary dark:text-primary-fixed mb-md">Tỉ Mỉ</div>
+<p class="text-on-surface-variant font-body-md">Mọi tác phẩm đều kể một câu chuyện. Chúng tôi giúp bạn viết nên câu chuyện của riêng mình thông qua những sản phẩm độc bản.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-xl">
+<div class="flex flex-col gap-sm">
+<h5 class="font-label-md text-on-surface">Về chúng tôi</h5>
+<a class="text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-body-md" href="./index.html">About Artisan Story</a>
+<a class="text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-body-md" href="./index.html">Sustainability Pledge</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h5 class="font-label-md text-on-surface">Hỗ trợ</h5>
+<a class="text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-body-md" href="./t_m_create_custom_request.html">Custom Request Guide</a>
+<a class="text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-body-md" href="./index.html">Safety &amp; Trust</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h5 class="font-label-md text-on-surface">Pháp lý</h5>
+<a class="text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-body-md" href="./index.html">Privacy Policy</a>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-md pt-lg border-t border-outline-variant/20">
+<p class="text-on-surface-variant font-body-md">© 2024 Tỉ Mỉ Creative Marketplace. Meticulously Crafted.</p>
+<div class="flex gap-md">
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" href="./index.html">language</a>
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" href="./index.html">share</a>
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" href="./index.html">alternate_email</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<div class="fixed bottom-0 left-0 w-full flex justify-around items-center py-base px-sm md:hidden bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-lg shadow-[0_-4px_20px_-2px_rgba(0,106,99,0.06)] z-50 rounded-t-xl">
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-primary-fixed rounded-full px-4 py-1" href="./index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high transition-colors" href="./t_m_creative_marketplace_1.html">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-label-md">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high transition-colors" href="./t_m_chat_negotiation.html">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[10px] font-label-md">Chat</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high transition-colors" href="./t_m_artisan_profile.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-label-md">Profile</span>
+</a>
+</div>
+<!-- Floating Action Button -->
+<a class="fixed bottom-24 right-md md:bottom-md md:right-md w-16 h-16 rounded-full bg-primary text-white shadow-lg hover:scale-105 active:scale-95 transition-all z-40 flex items-center justify-center group" href="./t_m_create_custom_request.html">
+<span class="material-symbols-outlined text-[32px]">add</span>
+<span class="absolute right-full mr-md px-md py-xs bg-on-surface text-white rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">Custom Ngay</span>
+</a>
+</body></html>

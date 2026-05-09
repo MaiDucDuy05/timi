@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#1b1c19",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-primary-container": "#704700",
+                        "outline": "#847463",
+                        "inverse-primary": "#ffb95a",
+                        "on-secondary-container": "#006f67",
+                        "surface-container-low": "#f5f3ee",
+                        "surface-bright": "#fbf9f4",
+                        "secondary-fixed-dim": "#71d7cd",
+                        "on-background": "#1b1c19",
+                        "tertiary-fixed": "#cbe6ff",
+                        "inverse-on-surface": "#f2f1ec",
+                        "surface-container-high": "#eae8e3",
+                        "on-primary-fixed": "#2a1800",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#845400",
+                        "on-surface-variant": "#524535",
+                        "primary-fixed-dim": "#ffb95a",
+                        "outline-variant": "#d6c3b0",
+                        "primary-container": "#ffb347",
+                        "tertiary-container": "#8ec8f7",
+                        "surface": "#fbf9f4",
+                        "tertiary": "#21638d",
+                        "primary-fixed": "#ffddb6",
+                        "error": "#ba1a1a",
+                        "background": "#fbf9f4",
+                        "primary": "#845400",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#30312e",
+                        "on-secondary-fixed": "#00201d",
+                        "surface-dim": "#dbdad5",
+                        "secondary": "#006a63",
+                        "surface-container": "#f0eee9",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#00504a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#001e30",
+                        "secondary-fixed": "#8ef4e9",
+                        "surface-variant": "#e4e2dd",
+                        "on-tertiary-container": "#04547d",
+                        "on-tertiary-fixed-variant": "#004b71",
+                        "tertiary-fixed-dim": "#93cdfc",
+                        "secondary-container": "#8bf1e6",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#643f00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "xl": "80px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "xs": "4px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Plus Jakarta Sans"],
+                        "h1": ["Plus Jakarta Sans"],
+                        "h2": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<header class="fixed top-0 z-50 w-full bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-[0_4px_20px_-2px_rgba(0,106,99,0.08)]">
+<nav class="flex justify-between items-center w-full px-lg py-md max-w-container-max mx-auto">
+<a class="font-h3 text-h3 text-primary dark:text-primary-fixed tracking-tight" href="./index.html">Tỉ Mỉ</a>
+<div class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_creative_marketplace_1.html">Khám phá</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_explore_artisans.html">Nghệ nhân</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_create_custom_request.html">Cách hoạt động</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Câu chuyện</a>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden lg:flex items-center bg-surface-container-high px-md py-xs rounded-full border border-outline-variant/30">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-md w-48" placeholder="Tìm kiếm tác phẩm..." type="text"/>
+</div>
+<div class="flex items-center gap-sm">
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_artisan_dashboard.html">notifications</a>
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_chat_negotiation.html">chat</a>
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_artisan_profile.html">account_circle</a>
+</div>
+</div>
+</nav>
+</header>
+<div class="flex-1 flex pt-[88px] max-w-container-max w-full mx-auto px-base md:px-lg gap-gutter">
+<aside class="hidden md:flex flex-col w-64 py-lg gap-md shrink-0">
+<div class="flex flex-col gap-xs">
+<a class="flex items-center gap-sm px-md py-sm bg-primary-container/20 text-primary font-label-md text-label-md rounded-xl transition-all" href="./t_m_artisan_dashboard.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span>Bảng điều khiển</span>
+</a>
+<a class="flex items-center gap-sm px-md py-sm text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md rounded-xl transition-all" href="./t_m_artisan_profile.html">
+<span class="material-symbols-outlined">auto_stories</span>
+<span>Hồ sơ tác phẩm</span>
+</a>
+<a class="flex items-center gap-sm px-md py-sm text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md rounded-xl transition-all" href="./t_m_chat_negotiation.html">
+<span class="material-symbols-outlined">mail</span>
+<span>Tin nhắn</span>
+</a>
+<a class="flex items-center gap-sm px-md py-sm text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md rounded-xl transition-all" href="./t_m_artisan_dashboard.html">
+<span class="material-symbols-outlined">settings</span>
+<span>Cài đặt</span>
+</a>
+</div>
+<div class="mt-auto p-md rounded-2xl bg-secondary-container/10 border border-secondary/10">
+<p class="font-label-md text-secondary font-bold mb-xs">Mẹo cho nghệ nhân</p>
+<p class="text-[12px] text-on-surface-variant leading-relaxed">Thêm video quy trình vào bộ sưu tập có thể tăng tỷ lệ chấp nhận báo giá lên 24%.</p>
+</div>
+</aside>
+<main class="flex-1 py-lg pb-xl flex flex-col gap-lg">
+<section class="flex flex-col gap-md">
+<h1 class="font-h2 text-h2 text-on-surface">Chào mừng trở lại, Nguyen.</h1>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="bg-surface-container-lowest p-md rounded-[24px] shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-surface-container flex flex-col gap-xs">
+<span class="text-on-surface-variant text-label-md font-label-md uppercase tracking-wider">Tổng thu nhập</span>
+<div class="flex items-end gap-xs">
+<span class="text-h2 font-h2 text-primary">₫42,850k</span>
+<span class="text-secondary text-sm font-bold mb-1 flex items-center"><span class="material-symbols-outlined text-sm">arrow_upward</span> 12%</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[24px] shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-surface-container flex flex-col gap-xs">
+<span class="text-on-surface-variant text-label-md font-label-md uppercase tracking-wider">Dự án đang thực hiện</span>
+<span class="text-h2 font-h2 text-on-surface">08</span>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[24px] shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-surface-container flex flex-col gap-xs">
+<span class="text-on-surface-variant text-label-md font-label-md uppercase tracking-wider">Yêu cầu mới</span>
+<span class="text-h2 font-h2 text-tertiary">03</span>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-lg">
+<div class="lg:col-span-2 flex flex-col gap-md">
+<div class="flex justify-between items-center">
+<h2 class="font-h3 text-h3 text-on-surface">Quản lý dự án</h2>
+<button class="text-primary font-label-md text-label-md hover:underline transition-all">Xem tất cả</button>
+</div>
+<div class="bg-surface-container-lowest rounded-[24px] shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-surface-container overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant/30">
+<th class="px-md py-sm font-label-md text-on-surface-variant">Tên dự án</th>
+<th class="px-md py-sm font-label-md text-on-surface-variant">Khách hàng</th>
+<th class="px-md py-sm font-label-md text-on-surface-variant">Trạng thái</th>
+<th class="px-md py-sm font-label-md text-on-surface-variant text-right">Hạn chót</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20">
+<tr>
+<td class="px-md py-md">
+<p class="font-label-md text-on-surface">Bàn làm việc gỗ gụ chạm khắc tay</p>
+<p class="text-xs text-on-surface-variant">Nội thất đặt làm</p>
+</td>
+<td class="px-md py-md text-body-md">Elena Rodriguez</td>
+<td class="px-md py-md">
+<span class="px-sm py-1 bg-primary-container/20 text-on-primary-container text-xs font-bold rounded-full">Đang thực hiện</span>
+</td>
+<td class="px-md py-md text-right text-body-md font-medium text-on-surface-variant">24/10</td>
+</tr>
+<tr>
+<td class="px-md py-md">
+<p class="font-label-md text-on-surface">Bộ đèn lồng lụa (x5)</p>
+<p class="text-xs text-on-surface-variant">Trang trí</p>
+</td>
+<td class="px-md py-md text-body-md">Marcus Chen</td>
+<td class="px-md py-md">
+<span class="px-sm py-1 bg-secondary-container/20 text-on-secondary-container text-xs font-bold rounded-full">Đã giao</span>
+</td>
+<td class="px-md py-md text-right text-body-md font-medium text-on-surface-variant">18/10</td>
+</tr>
+<tr>
+<td class="px-md py-md">
+<p class="font-label-md text-on-surface">Bộ sưu tập bình gốm</p>
+<p class="text-xs text-on-surface-variant">Đồ bếp</p>
+</td>
+<td class="px-md py-md text-body-md">Sarah Williams</td>
+<td class="px-md py-md">
+<span class="px-sm py-1 bg-surface-container-highest text-on-surface-variant text-xs font-bold rounded-full">Đang báo giá</span>
+</td>
+<td class="px-md py-md text-right text-body-md font-medium text-on-surface-variant">30/10</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="flex flex-col gap-md">
+<h2 class="font-h3 text-h3 text-on-surface">Yêu cầu mới</h2>
+<div class="flex flex-col gap-sm">
+<div class="p-md rounded-[24px] bg-white border border-surface-container shadow-sm hover:shadow-md transition-shadow">
+<div class="flex gap-sm items-start mb-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-container/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary">brush</span>
+</div>
+<div class="flex-1">
+<h4 class="font-label-md text-on-surface">Túi đeo da custom</h4>
+<p class="text-xs text-on-surface-variant">Yêu cầu bởi Liam T. • 2 giờ trước</p>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant mb-md line-clamp-2">"Mình đang tìm một chiếc túi đeo laptop tối giản, kích thước vừa cho MacBook 16 inch. Cần ngăn bên trong để đựng sạc."</p>
+<a class="w-full py-2 bg-primary text-on-primary rounded-xl font-label-md text-label-md hover:bg-primary/90 transition-colors text-center" href="./t_m_create_custom_request.html">Duyệt &amp; Báo giá</a>
+</div>
+<div class="p-md rounded-[24px] bg-white border border-surface-container shadow-sm hover:shadow-md transition-shadow">
+<div class="flex gap-sm items-start mb-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary">palette</span>
+</div>
+<div class="flex-1">
+<h4 class="font-label-md text-on-surface">Hộp trang sức sơn mài</h4>
+<p class="text-xs text-on-surface-variant">Yêu cầu bởi Sophie V. • 5 giờ trước</p>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant mb-md line-clamp-2">"Phong cách Việt Nam truyền thống, khảm trai. Quà cưới cho chị gái mình."</p>
+<a class="w-full py-2 bg-primary text-on-primary rounded-xl font-label-md text-label-md hover:bg-primary/90 transition-colors text-center" href="./t_m_create_custom_request.html">Duyệt &amp; Báo giá</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/30 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-lg py-xl max-w-container-max mx-auto gap-md">
+<div class="flex flex-col gap-xs items-center md:items-start">
+<a class="font-h2 text-h2 text-primary dark:text-primary-fixed" href="./index.html">Tỉ Mỉ</a>
+<p class="font-body-md text-body-md text-on-surface-variant">Chế tác tỉ mỉ.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="./t_m_artisan_profile.html">Về câu chuyện nghệ nhân</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="./index.html">Cam kết bền vững</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="./t_m_create_custom_request.html">Hướng dẫn yêu cầu custom</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="./index.html">An toàn &amp; Tin cậy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="./index.html">Chính sách quyền riêng tư</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-70">© 2024 Tỉ Mỉ Chợ Sáng Tạo.</p>
+</div>
+</footer>
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center py-base px-sm md:hidden bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-lg shadow-[0_-4px_20px_-2px_rgba(0,106,99,0.06)] z-50 rounded-t-xl">
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-primary-fixed rounded-full px-4 py-1 transition-transform scale-100 active:scale-90" href="./t_m_artisan_dashboard.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-md text-[10px]">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high transition-colors" href="./t_m_creative_marketplace_1.html">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-md text-[10px]">Khám phá</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high transition-colors" href="./t_m_chat_negotiation.html">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="font-label-md text-[10px]">Trò chuyện</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high transition-colors" href="./t_m_artisan_profile.html">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-[10px]">Hồ sơ</span>
+</a>
+</nav>
+</body></html>

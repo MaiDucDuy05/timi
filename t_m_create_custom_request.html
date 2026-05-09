@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#1b1c19",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e4e2dd",
+                    "on-primary-container": "#704700",
+                    "outline": "#847463",
+                    "inverse-primary": "#ffb95a",
+                    "on-secondary-container": "#006f67",
+                    "surface-container-low": "#f5f3ee",
+                    "surface-bright": "#fbf9f4",
+                    "secondary-fixed-dim": "#71d7cd",
+                    "on-background": "#1b1c19",
+                    "tertiary-fixed": "#cbe6ff",
+                    "inverse-on-surface": "#f2f1ec",
+                    "surface-container-high": "#eae8e3",
+                    "on-primary-fixed": "#2a1800",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#845400",
+                    "on-surface-variant": "#524535",
+                    "primary-fixed-dim": "#ffb95a",
+                    "outline-variant": "#d6c3b0",
+                    "primary-container": "#ffb347",
+                    "tertiary-container": "#8ec8f7",
+                    "surface": "#fbf9f4",
+                    "tertiary": "#21638d",
+                    "primary-fixed": "#ffddb6",
+                    "error": "#ba1a1a",
+                    "background": "#fbf9f4",
+                    "primary": "#845400",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#30312e",
+                    "on-secondary-fixed": "#00201d",
+                    "surface-dim": "#dbdad5",
+                    "secondary": "#006a63",
+                    "surface-container": "#f0eee9",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#00504a",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#001e30",
+                    "secondary-fixed": "#8ef4e9",
+                    "surface-variant": "#e4e2dd",
+                    "on-tertiary-container": "#04547d",
+                    "on-tertiary-fixed-variant": "#004b71",
+                    "tertiary-fixed-dim": "#93cdfc",
+                    "secondary-container": "#8bf1e6",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#643f00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "24px",
+                    "xl": "80px",
+                    "sm": "12px",
+                    "lg": "48px",
+                    "xs": "4px",
+                    "container-max": "1280px",
+                    "base": "8px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "h3": ["Plus Jakarta Sans"],
+                    "h1": ["Plus Jakarta Sans"],
+                    "h2": ["Plus Jakarta Sans"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbf9f4;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 z-50 w-full bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-[0_4px_20px_-2px_rgba(0,106,99,0.08)]">
+<nav class="flex justify-between items-center w-full px-lg py-md max-w-container-max mx-auto">
+<a class="font-h3 text-h3 text-primary dark:text-primary-fixed tracking-tight" href="./index.html">Tỉ Mỉ</a>
+<div class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_creative_marketplace_1.html">Khám phá</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_explore_artisans.html">Nghệ nhân</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-md text-label-md" href="./t_m_create_custom_request.html">Cách hoạt động</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Câu chuyện</a>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden lg:flex items-center bg-surface-container-high px-md py-xs rounded-full border border-outline-variant/30">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-md w-48" placeholder="Tìm kiếm tác phẩm..." type="text"/>
+</div>
+<div class="flex items-center gap-sm">
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_artisan_dashboard.html">notifications</a>
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_chat_negotiation.html">chat</a>
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_artisan_profile.html">account_circle</a>
+</div>
+</div>
+</nav>
+</header>
+<main class="pt-xl pb-xl px-md max-w-[800px] mx-auto min-h-screen">
+<!-- Progress Indicator -->
+<div class="mt-lg mb-xl">
+<div class="flex justify-between items-center mb-base">
+<span class="text-label-md font-label-md text-primary uppercase tracking-widest">Tóm tắt dự án</span>
+<span class="text-label-md font-label-md text-on-surface-variant">Bước 1/1</span>
+</div>
+<div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="w-3/4 h-full bg-primary rounded-full"></div>
+</div>
+</div>
+<section class="space-y-xl">
+<header class="text-center md:text-left space-y-sm">
+<h1 class="font-h1 text-h1 text-on-surface">Bắt đầu dự án custom của bạn</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Kết nối với nghệ nhân bậc thầy để biến ý tưởng độc đáo của bạn thành hiện thực. Yêu cầu càng chi tiết, chúng tôi càng dễ ghép bạn với người phù hợp.</p>
+</header>
+<form class="space-y-lg">
+<!-- Image Upload Area -->
+<div class="group">
+<label class="block font-label-md text-label-md text-on-surface mb-sm">Hình ảnh tham khảo hoặc sản phẩm hiện có</label>
+<div class="relative w-full aspect-[16/9] md:aspect-[21/9] rounded-xl border-2 border-dashed border-outline-variant hover:border-primary transition-colors bg-surface-container-lowest flex flex-col items-center justify-center gap-base cursor-pointer overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover opacity-10 group-hover:opacity-20 transition-opacity" data-alt="A sophisticated close-up of high-quality artisan pottery tools and raw clay resting on a minimalist wooden workbench. The scene is bathed in soft, warm natural sunlight streaming from a side window, creating deep, elegant shadows and emphasizing a tactile, premium craft aesthetic. The color palette features warm beiges, soft creams, and earthy ochre tones, evoking a sense of calm intentionality and meticulous manual labor in a clean studio environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpyJuHlkzZ040s78xE33NoEepBAEM5lShc8tpzcAXwZyy9tTJlSGOK8p-GeDbrq-bojuMpkfnQg0R2ss074ZAert1eqKPEHwQzHBdEcoIQAU_LX7Y8IjnJPJ_Ln6O4MxIJCFDGPizyZNYQqLns26EhTjarPWS93-rlxHMFCAIWyM-i8g1X8ZG5IK-LlGJhWQHcqjfjWUatnmsfgW_ODKWQb7GfyFYbBnxqKNe6_A09FkAr8YgJQ-XEIAeh8kSTDztoauy0ctfiYA"/>
+<span class="material-symbols-outlined text-outline text-[48px]" data-icon="cloud_upload">cloud_upload</span>
+<p class="font-label-md text-label-md text-on-surface-variant">Kéo thả ảnh vào đây hoặc <span class="text-primary underline">duyệt tệp</span></p>
+<p class="text-[12px] text-outline">JPG, PNG hoặc PDF. Tối đa 10MB.</p>
+</div>
+</div>
+<!-- Text Area -->
+<div class="space-y-sm">
+<label class="block font-label-md text-label-md text-on-surface" for="idea">Mô tả ý tưởng của bạn</label>
+<textarea class="w-full p-md bg-surface-container rounded-xl border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary text-body-md transition-all placeholder:text-outline" id="idea" placeholder="Hãy cho chúng tôi biết về chất liệu, phong cách và câu chuyện đằng sau tác phẩm này..." rows="6"></textarea>
+</div>
+<!-- Dual Column Layout for Budget and Timeline -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Budget Range -->
+<div class="space-y-md">
+<label class="block font-label-md text-label-md text-on-surface">Khoảng ngân sách dự kiến</label>
+<div class="space-y-md">
+<div class="flex justify-between items-center bg-surface-container-high p-md rounded-xl">
+<span class="font-label-md text-label-md text-on-surface-variant">$200 - $500</span>
+<span class="material-symbols-outlined text-primary" data-icon="payments">payments</span>
+</div>
+<input class="w-full h-1.5 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-primary" max="2000" min="50" step="50" type="range"/>
+<div class="flex justify-between text-[11px] font-label-md text-outline uppercase tracking-wider">
+<span>Cơ bản</span>
+<span>Chuyên nghiệp</span>
+<span>Tuyệt tác</span>
+</div>
+</div>
+</div>
+<!-- Timeline -->
+<div class="space-y-md">
+<label class="block font-label-md text-label-md text-on-surface" for="deadline">Ngày hoàn thành mong muốn</label>
+<div class="relative">
+<input class="w-full p-md bg-surface-container rounded-xl border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary text-body-md transition-all appearance-none" id="deadline" type="date"/>
+<span class="material-symbols-outlined absolute right-md top-1/2 -translate-y-1/2 text-outline pointer-events-none" data-icon="calendar_today">calendar_today</span>
+</div>
+<p class="text-[12px] text-on-surface-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]" data-icon="info">info</span>
+                            Trung bình dự án thủ công mất 3–5 tuần.
+                        </p>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="pt-lg">
+<button class="w-full md:w-auto px-xl py-md bg-primary-container text-on-primary-container font-label-md text-label-md rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.02] active:scale-95 transition-all duration-300 flex items-center justify-center gap-sm" type="submit">
+                        Submit Request
+                        <span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</form>
+</section>
+<!-- Contextual Help Card -->
+<aside class="mt-xl p-lg bg-secondary-container/30 border border-secondary/10 rounded-2xl flex flex-col md:flex-row gap-lg items-center">
+<div class="w-16 h-16 rounded-full overflow-hidden shrink-0 border-2 border-primary">
+<img class="w-full h-full object-cover" data-alt="A portrait of a senior Vietnamese artisan craftsman with a gentle, wise expression. He is wearing a simple indigo-dyed linen shirt and stands in a sun-drenched studio filled with woven bamboo artifacts. The lighting is soft and golden, highlighting the textures of his weathered skin and the intricate patterns of the bamboo crafts around him. The atmosphere is one of profound experience, patience, and authentic human connection in a modern light-mode setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwVteEJko-YhNSUGVXkW0kIaMMUXeRoFrt6zz-DXYwt8q_PATBe-cBjKynyzyTlfvQD82F4OmYoap2qOL5KBgUFWbI-SmmGYgecU3lJLxLQu3-mFasNZ6jFBtAJoAavqD6wwGe26owrKvitiuF8RADWWxrMXQ8VGUMuhGq84Epqv19loJ4--rt2fibiX1cn2wk2DiO8e1haRtMazW0Y87ROhAf0wyJy0DYMoy9OrJWLeLPtywGmvZbgEN3gh7AgKadi_eREqBqlQ"/>
+</div>
+<div class="space-y-xs text-center md:text-left">
+<h4 class="font-h3 text-[18px] text-on-secondary-container">Cần tư vấn?</h4>
+<p class="font-body-md text-body-md text-on-secondary-container/80">Người phụ trách chính của chúng tôi, anh Minh, sẵn sàng hỗ trợ bạn tinh chỉnh chi tiết dự án trước khi bạn chốt với nghệ nhân.</p>
+<button class="mt-sm font-label-md text-label-md text-secondary hover:underline flex items-center justify-center md:justify-start gap-xs">
+                Nhắn người phụ trách <span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</aside>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-lg py-xl max-w-container-max mx-auto gap-md">
+<div class="space-y-sm text-center md:text-left">
+<span class="font-h2 text-h2 text-primary dark:text-primary-fixed">Tỉ Mỉ</span>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">Kết nối sự trân trọng toàn cầu với tay nghề thủ công Việt Nam.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-lg">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./index.html">Về câu chuyện nghệ nhân</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./index.html">Cam kết bền vững</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./t_m_create_custom_request.html">Hướng dẫn yêu cầu custom</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./index.html">An toàn &amp; Tin cậy</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./index.html">Chính sách quyền riêng tư</a>
+</div>
+</div>
+<div class="pb-xl text-center">
+<p class="font-label-md text-[12px] text-outline">© 2024 Tỉ Mỉ Chợ Sáng Tạo. Chế tác tỉ mỉ.</p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center py-base px-sm md:hidden bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-lg shadow-[0_-4px_20px_-2px_rgba(0,106,99,0.06)] z-50 rounded-t-xl">
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high transition-colors p-2 rounded-xl">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-md text-[10px]">Trang chủ</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high transition-colors p-2 rounded-xl">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-md text-[10px]">Khám phá</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high transition-colors p-2 rounded-xl">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-label-md text-[10px]">Trò chuyện</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-primary-fixed rounded-full px-4 py-1">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-[10px]">Hồ sơ</span>
+</div>
+</nav>
+</body></html>

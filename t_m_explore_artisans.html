@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#1b1c19",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-primary-container": "#704700",
+                        "outline": "#847463",
+                        "inverse-primary": "#ffb95a",
+                        "on-secondary-container": "#006f67",
+                        "surface-container-low": "#f5f3ee",
+                        "surface-bright": "#fbf9f4",
+                        "secondary-fixed-dim": "#71d7cd",
+                        "on-background": "#1b1c19",
+                        "tertiary-fixed": "#cbe6ff",
+                        "inverse-on-surface": "#f2f1ec",
+                        "surface-container-high": "#eae8e3",
+                        "on-primary-fixed": "#2a1800",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#845400",
+                        "on-surface-variant": "#524535",
+                        "primary-fixed-dim": "#ffb95a",
+                        "outline-variant": "#d6c3b0",
+                        "primary-container": "#ffb347",
+                        "tertiary-container": "#8ec8f7",
+                        "surface": "#fbf9f4",
+                        "tertiary": "#21638d",
+                        "primary-fixed": "#ffddb6",
+                        "error": "#ba1a1a",
+                        "background": "#fbf9f4",
+                        "primary": "#845400",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#30312e",
+                        "on-secondary-fixed": "#00201d",
+                        "surface-dim": "#dbdad5",
+                        "secondary": "#006a63",
+                        "surface-container": "#f0eee9",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#00504a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#001e30",
+                        "secondary-fixed": "#8ef4e9",
+                        "surface-variant": "#e4e2dd",
+                        "on-tertiary-container": "#04547d",
+                        "on-tertiary-fixed-variant": "#004b71",
+                        "tertiary-fixed-dim": "#93cdfc",
+                        "secondary-container": "#8bf1e6",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#643f00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "12px",
+                        "2xl": "24px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "xl": "80px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "xs": "4px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Plus Jakarta Sans"],
+                        "h1": ["Plus Jakarta Sans"],
+                        "h2": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- TopNavBar -->
+<header class="fixed top-0 z-50 w-full bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-[0_4px_20px_-2px_rgba(0,106,99,0.08)]">
+<nav class="flex justify-between items-center w-full px-lg py-md max-w-container-max mx-auto">
+<a class="font-h3 text-h3 text-primary dark:text-primary-fixed tracking-tight" href="./index.html">Tỉ Mỉ</a>
+<div class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_creative_marketplace_1.html">Khám phá</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-md text-label-md" href="./t_m_explore_artisans.html">Nghệ nhân</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_create_custom_request.html">Cách hoạt động</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Câu chuyện</a>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden lg:flex items-center bg-surface-container-high px-md py-xs rounded-full border border-outline-variant/30">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-md w-48" placeholder="Tìm kiếm tác phẩm..." type="text"/>
+</div>
+<div class="flex items-center gap-sm">
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_artisan_dashboard.html">notifications</a>
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_chat_negotiation.html">chat</a>
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_artisan_profile.html">account_circle</a>
+</div>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-xl px-md max-w-container-max mx-auto">
+<!-- Hero Section & Category Filters -->
+<section class="mb-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-md mb-md">
+<div>
+<h1 class="font-h1 text-h1 text-on-surface mb-xs">Khám phá tay nghề thủ công</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">Khám phá những món đồ độc bản được chế tác tỉ mỉ bởi các nghệ nhân độc lập từ khắp nơi trên thế giới.</p>
+</div>
+<div class="flex items-center gap-sm">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Sắp xếp</span>
+<select class="bg-surface-container-high border-none rounded-lg font-label-md text-label-md text-primary py-2 px-4 focus:ring-primary">
+<option>Phổ biến</option>
+<option>Đánh giá</option>
+<option>Giá: Thấp đến cao</option>
+<option>Giá: Cao đến thấp</option>
+</select>
+</div>
+</div>
+<!-- Categories Scroll -->
+<div class="flex gap-sm overflow-x-auto pb-xs scrollbar-hide">
+<button class="flex items-center gap-xs bg-primary text-on-primary px-md py-sm rounded-full font-label-md whitespace-nowrap">
+<span class="material-symbols-outlined text-[20px]">grid_view</span> Tất cả danh mục
+                </button>
+<button class="flex items-center gap-xs bg-surface-container-high text-on-surface-variant hover:bg-primary-fixed-dim px-md py-sm rounded-full font-label-md transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[20px]">dry_cleaning</span> Quần áo
+                </button>
+<button class="flex items-center gap-xs bg-surface-container-high text-on-surface-variant hover:bg-primary-fixed-dim px-md py-sm rounded-full font-label-md transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span> Túi xách
+                </button>
+<button class="flex items-center gap-xs bg-surface-container-high text-on-surface-variant hover:bg-primary-fixed-dim px-md py-sm rounded-full font-label-md transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[20px]">steps</span> Giày dép
+                </button>
+<button class="flex items-center gap-xs bg-surface-container-high text-on-surface-variant hover:bg-primary-fixed-dim px-md py-sm rounded-full font-label-md transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[20px]">watch</span> Phụ kiện
+                </button>
+<button class="flex items-center gap-xs bg-surface-container-high text-on-surface-variant hover:bg-primary-fixed-dim px-md py-sm rounded-full font-label-md transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[20px]">eco</span> Bền vững
+                </button>
+</div>
+</section>
+<!-- Bento Grid Discovery -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Featured Artisan (Large Card) -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-2xl aspect-[16/9] shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A cinematic, wide-angle photograph of a master artisan working in a sun-drenched pottery studio. The morning light streams through large windows, catching the dust motes in the air and highlighting the organic texture of the wet clay on a spinning wheel. The color palette is composed of warm terracotta, soft creams, and deep forest greens. The atmosphere is peaceful, artistic, and emphasizes meticulous craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3eORP7en2v3xGIuYxUrKGp8lPGkS9_rWdB_WV0pcduzG5JZfxPrKVymFp7QWcteeH7IN3fYUQvs3atphEbKyPIT92eD3U7G8rJxO_VaKXxZWtahc_-WVZJKdRrbGrh7_0E7hanOyx__iHIxBInbFTyQyazO2Lf25wbQdvaYMAcVqsPcftj0-ZnqiEXo4OMOkVf4RjWeXI2xsUeWg85gc-zqpQWdSyA_OC2MkBAcZTVGrKWE-1YdZ3yTAWeA0mFerD7r5YSPGVCA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg text-on-primary">
+<div class="flex items-center gap-sm mb-sm">
+<img class="w-12 h-12 rounded-full border-2 border-primary-container" data-alt="A professional portrait of a female artisan with a kind smile, set against a blurred background of a creative workshop. The lighting is soft and natural, emphasizing her authentic expression and artistic persona. The image uses a warm, neutral color palette with hints of pastel orange, reflecting the Tỉ Mỉ brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdl3Uszrrm0Rm9ILG18b4GtmfLAdrM3H2daDnx9wwquABOdgpww5rbMa2NSrAM6bbhpbxvC65stA1aI9eI7-QbQ1vq4oThbnUphmKl7qsBeIXUjT33WfZOxi64onURNeqkEw-PRa2D7VUEYCbIf199rvuLpOhWyNyDhXLx9Poz6_Rw99MPiqCNk3Qgygxc7vhPZGIGHLdr4qxcbbzWl4UvL_Zv9267Ma7M5AeLu38leTppH5x4gud_NodIubzUvhFfky_fsH_VlA"/>
+<div>
+<p class="font-label-md text-label-md">Nghệ nhân của tháng</p>
+<h3 class="font-h3 text-h3">Elena Varela</h3>
+</div>
+</div>
+<p class="text-body-md max-w-md opacity-90">Chuyên gốm vuốt tay lấy cảm hứng từ bờ biển Địa Trung Hải. Mỗi tác phẩm đều kể một câu chuyện về biển cả.</p>
+</div>
+</div>
+<!-- Vertical Product Card -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-2xl bg-surface-container shadow-sm flex flex-col">
+<div class="relative flex-1 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-end product photograph of handcrafted leather boots resting on a minimalist white pedestal. The lighting is studio-quality, creating soft, elegant shadows that define the premium texture of the tan leather. The aesthetic is extremely clean and editorial, using a palette of warm browns, soft beiges, and crisp whites to evoke a sense of timeless luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_cHB3pulN0hITSgMwbLo4R6HtZnQ65trxfLYDGHhTJ316dS0qY-t4FD-iBckRpF48UdKw1ycM17hxtKkk7qSICgojWAoFXRXudmJks3UY3VwAFz-dAII9s3z4d_4ofFbnXj5ea55AOOK81YPDvUm8YZOLffAVAVyOqGvei6Tx1FACYS-m6yvaHXVnN9Rnv478u2YHRAXcAQkQQ6bVoOyNrkLQ96QiS456awqOUhP8xrYbR0p1vbylQNVnaJF7fnYvmg1scLftOQ"/>
+<div class="absolute top-sm right-sm glass-card p-2 rounded-full text-primary">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+</div>
+<div class="p-md">
+<div class="flex justify-between items-start mb-xs">
+<h4 class="font-h3 text-body-lg text-on-surface">Bốt da Nomad</h4>
+<span class="font-h3 text-body-lg text-secondary">$280</span>
+</div>
+<p class="text-on-surface-variant text-label-md mb-md">Da thuộc thảo mộc, may tay.</p>
+<button class="w-full bg-primary text-on-primary py-sm rounded-xl font-label-md hover:bg-on-primary-fixed-variant transition-colors">Thêm vào giỏ</button>
+</div>
+</div>
+<!-- Small Square Cards Row -->
+<div class="md:col-span-3 group relative overflow-hidden rounded-2xl bg-surface-container shadow-sm">
+<div class="aspect-square overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A detailed close-up of a minimalist leather handbag in a muted sage green color. The bag is placed in a bright, airy setting with soft, diffused sunlight. The focus is on the intricate stitching and high-quality hardware. The overall mood is sophisticated and modern, adhering to a minimalist gallery aesthetic with soft shadows and a neutral backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZ_kjmwSxdWBTLNr0qvC0PH40gKKhdQr-pFpQ91h8ARADIzP_J2HLihyQLlmkDfZSkOD22BTxJDkGCSDrUW1h1CQvKSkI31LDuS6RdEEnoq2BzNBwKouyTGvi1x3pkq2SwOq-ljpxAFJdGB4Bgzjp8OPTvzW8PHcf72fb1weGtdfAyWefMEaj-f1DI53TzhqZuoZR4F0gts2JZ1uqxPWMYMRjtJdebxua9lnuddURujD0Ys_5BQeiuXqazy-7-Bb876duANjUz-A"/>
+<div class="absolute bottom-sm left-sm glass-card px-3 py-1 rounded-full">
+<span class="font-label-md text-label-md text-on-surface">$145</span>
+</div>
+</div>
+<div class="p-sm">
+<h5 class="font-label-md text-on-surface">Túi tote tối giản màu xanh sage</h5>
+<p class="text-[12px] text-on-surface-variant">bởi Studio Minimal</p>
+</div>
+</div>
+<div class="md:col-span-3 group relative overflow-hidden rounded-2xl bg-surface-container shadow-sm">
+<div class="aspect-square overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A premium close-up of a hand-woven linen scarf with delicate fringe details. The textile is draped over a weathered wooden bench in a garden setting, with dappled sunlight creating a soft, natural pattern. The colors are earthy and calm, featuring muted linens and warm wood tones, reflecting a commitment to sustainability and natural materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp1ZqXF80e-LD_on0PmFlVzyC1K-wC1ea1oY2-OkCaL3wRaU2bHIEDMabYJqjdZ3aBQkrtPSkbd8nwsOAk_wk2n48VuQn2uxAx1P_AWYBNKTFYIcMueiqotrdwNLD_qAgXloAJHk4pUis-MO7ytPNH4p7IiQDkDHNICb-DAGcai7oVyvfDSKtwbum9OnNWcRSslfldGbs0lp4pM-FuoMmUM9kN5n9UHfVhMcQiqOc5-JbpKoajzLWDFJuodtVorX9oaVYmtbLNSA"/>
+<div class="absolute bottom-sm left-sm glass-card px-3 py-1 rounded-full">
+<span class="font-label-md text-label-md text-on-surface">$65</span>
+</div>
+</div>
+<div class="p-sm">
+<h5 class="font-label-md text-on-surface">Khăn linen hữu cơ</h5>
+<p class="text-[12px] text-on-surface-variant">bởi Weaver’s Nest</p>
+</div>
+</div>
+<div class="md:col-span-3 group relative overflow-hidden rounded-2xl bg-surface-container shadow-sm">
+<div class="aspect-square overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A set of four ceramic espresso cups with a speckled glaze, arranged neatly on a marble countertop. The lighting is bright and high-key, creating a clean, modern look. The palette includes creamy whites, soft greys, and subtle earth tones. The focus is sharp, highlighting the unique textures and handmade nature of the ceramics in an editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAReUmWna29YlBwKWL93YxZwL9dFxKqwqawwlJTVMKmjYy8J_7XxhiAAJV0Kq3zu_FxSZCn4T4uBM55CKorXqvPZ6q8XVJEYptUFU24JD3LM3bRASF32NflJzf7qZ7Sk6rpb6fblgHHS3HUwzdGNPMb-01DLZeBCwl69cCeId_G0CvfXqpmrL5SNhZ-ptuf8LZ-HSZnB2rAuAzpErTUQS446RhaKRxx6o2EO95leZxU5DcBV3V1gHoJ_zp8YOC3zRs6XK4OYkBP5Q"/>
+<div class="absolute bottom-sm left-sm glass-card px-3 py-1 rounded-full">
+<span class="font-label-md text-label-md text-on-surface">$88</span>
+</div>
+</div>
+<div class="p-sm">
+<h5 class="font-label-md text-on-surface">Bộ gốm men lốm đốm</h5>
+<p class="text-[12px] text-on-surface-variant">bởi Earth &amp; Fire</p>
+</div>
+</div>
+<div class="md:col-span-3 group relative overflow-hidden rounded-2xl bg-surface-container shadow-sm">
+<div class="aspect-square overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="An artistic flat-lay of handcrafted brass jewelry, including a bold cuff and delicate earrings, laid out on a textured linen cloth. The warm gold tones of the brass contrast beautifully with the cool off-white of the fabric. The lighting is soft and directional, casting long, elegant shadows that add depth and a sense of premium luxury to the composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoPPDYl-U-VnVwp82T0sHIb_ia07jhRBW47w_dWbDFP6hQFtHIi_orgfwXf6T-nxxsqtqusLNi-Vt3d12n5LkEMU2GuA5bMHQWR2ZgugYd8poxZYSxU2fvFvy9bsVxpoMBZprQp0_jHac2NMJXjFsxy4srS6iLdmGHTKKDD13z4_uQWqmICOzGS8miPQ5WJCvLiEH7btLzlMWQvtEbzMoErUDv2f3-sGuRz-gsvhf4aZC5-B68cS2UUjTk908mZXk6tOUF_p7O5Q"/>
+<div class="absolute bottom-sm left-sm glass-card px-3 py-1 rounded-full">
+<span class="font-label-md text-label-md text-on-surface">$120</span>
+</div>
+</div>
+<div class="p-sm">
+<h5 class="font-label-md text-on-surface">Vòng tay gò thủ công</h5>
+<p class="text-[12px] text-on-surface-variant">bởi Forge &amp; Flow</p>
+</div>
+</div>
+<!-- Wide Story Card -->
+<div class="md:col-span-12 relative h-80 rounded-2xl overflow-hidden bg-secondary-container/30 flex items-center p-lg">
+<div class="relative z-10 max-w-lg">
+<span class="bg-secondary text-on-secondary px-3 py-1 rounded-full text-label-md uppercase tracking-widest mb-md inline-block">Sustainability Pledge</span>
+<h2 class="font-h2 text-h2 text-on-secondary-container mb-md">Crafted with a Conscience</h2>
+<p class="text-body-md text-on-secondary-container/80 mb-lg">Every purchase on Tỉ Mỉ supports traditional craft techniques and sustainable livelihoods for our global community of makers.</p>
+<button class="bg-secondary text-on-secondary px-lg py-sm rounded-xl font-label-md hover:bg-on-secondary-fixed-variant transition-colors">Our Impact Story</button>
+</div>
+<img class="absolute right-0 top-0 h-full w-1/2 object-cover opacity-60 mix-blend-multiply md:opacity-100 md:mix-blend-normal" data-alt="A lush, vibrant image of raw textile fibers and natural dyes in a rustic outdoor setting. The scene includes bundles of indigo-dyed yarn and dried flowers used for coloring. The lighting is warm and golden, suggesting a late afternoon glow. The color palette is rich with deep blues, ochre yellows, and earthy reds, emphasizing the natural beauty and sustainable process of traditional crafting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2DALnQPIRx4C53z55wpVb5gJmnX5mkAL11sw_MjgmLlhsVQLFoBk4q9uYuQKknyiCAehOAVreaCUnBGL1qw2CfF98UNetzF2X6wiFcwHkFpaMUm1R3rcVGEoYdWU_wHQ7umrrfzNpjnYchytgTDLiihRRmwv_2MADKzrKxOUbFUXtxQ_o07N7nfZVQ9v5ONZ85qMzacliHN6gxe8kWu0tbdj9UAmty5xvm8Z9AXap05lm6THmwg1YwvchPQcTvsc7tbOPxRwrZg"/>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-md right-md md:bottom-lg md:right-lg z-40 flex items-center gap-sm bg-primary-container text-on-primary-container px-lg py-md rounded-full shadow-lg hover:shadow-xl transition-all scale-100 hover:scale-105 active:scale-95 group">
+<span class="material-symbols-outlined group-hover:rotate-12 transition-transform">edit_note</span>
+<span class="font-label-md text-label-md">Create Request</span>
+</button>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center py-base px-sm md:hidden bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-lg shadow-[0_-4px_20px_-2px_rgba(0,106,99,0.06)] z-50 rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant" href="./index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-label-md mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1" href="./t_m_creative_marketplace_1.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="text-[10px] font-label-md">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant" href="./t_m_chat_negotiation.html">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[10px] font-label-md mt-1">Chat</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant" href="./t_m_artisan_profile.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-label-md mt-1">Profile</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-lg py-xl max-w-container-max mx-auto gap-md">
+<div class="flex flex-col items-center md:items-start gap-sm">
+<span class="font-h2 text-h2 text-primary">Tỉ Mỉ</span>
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left max-w-xs">Connecting conscious collectors with meticulous artisans.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md" href="./index.html">About Artisan Story</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md" href="./index.html">Sustainability Pledge</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md" href="./t_m_create_custom_request.html">Custom Request Guide</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md" href="./index.html">Safety &amp; Trust</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md" href="./index.html">Privacy Policy</a>
+</div>
+<div class="text-on-surface-variant font-body-md text-[14px]">
+                © 2024 Tỉ Mỉ Creative Marketplace. Meticulously Crafted.
+            </div>
+</div>
+</footer>
+</body></html>

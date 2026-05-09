@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface": "#1b1c19",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "surface-container-highest": "#e4e2dd",
+                      "on-primary-container": "#704700",
+                      "outline": "#847463",
+                      "inverse-primary": "#ffb95a",
+                      "on-secondary-container": "#006f67",
+                      "surface-container-low": "#f5f3ee",
+                      "surface-bright": "#fbf9f4",
+                      "secondary-fixed-dim": "#71d7cd",
+                      "on-background": "#1b1c19",
+                      "tertiary-fixed": "#cbe6ff",
+                      "inverse-on-surface": "#f2f1ec",
+                      "surface-container-high": "#eae8e3",
+                      "on-primary-fixed": "#2a1800",
+                      "on-error": "#ffffff",
+                      "surface-tint": "#845400",
+                      "on-surface-variant": "#524535",
+                      "primary-fixed-dim": "#ffb95a",
+                      "outline-variant": "#d6c3b0",
+                      "primary-container": "#ffb347",
+                      "tertiary-container": "#8ec8f7",
+                      "surface": "#fbf9f4",
+                      "tertiary": "#21638d",
+                      "primary-fixed": "#ffddb6",
+                      "error": "#ba1a1a",
+                      "background": "#fbf9f4",
+                      "primary": "#845400",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-surface": "#30312e",
+                      "on-secondary-fixed": "#00201d",
+                      "surface-dim": "#dbdad5",
+                      "secondary": "#006a63",
+                      "surface-container": "#f0eee9",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#00504a",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed": "#001e30",
+                      "secondary-fixed": "#8ef4e9",
+                      "surface-variant": "#e4e2dd",
+                      "on-tertiary-container": "#04547d",
+                      "on-tertiary-fixed-variant": "#004b71",
+                      "tertiary-fixed-dim": "#93cdfc",
+                      "secondary-container": "#8bf1e6",
+                      "on-error-container": "#93000a",
+                      "on-primary-fixed-variant": "#643f00"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "24px",
+                      "xl": "80px",
+                      "sm": "12px",
+                      "lg": "48px",
+                      "xs": "4px",
+                      "container-max": "1280px",
+                      "base": "8px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "h3": ["Plus Jakarta Sans"],
+                      "h1": ["Plus Jakarta Sans"],
+                      "h2": ["Plus Jakarta Sans"],
+                      "body-md": ["Be Vietnam Pro"],
+                      "label-md": ["Plus Jakarta Sans"],
+                      "body-lg": ["Be Vietnam Pro"]
+              },
+              "fontSize": {
+                      "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background font-body-md text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 z-50 w-full bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-[0_4px_20px_-2px_rgba(0,106,99,0.08)]">
+<nav class="flex justify-between items-center w-full px-lg py-md max-w-container-max mx-auto">
+<a class="font-h3 text-h3 text-primary dark:text-primary-fixed tracking-tight" href="./index.html">Tỉ Mỉ</a>
+<div class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_creative_marketplace_1.html">Khám phá</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_explore_artisans.html">Nghệ nhân</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="./t_m_create_custom_request.html">Cách hoạt động</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Câu chuyện</a>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden lg:flex items-center bg-surface-container-high px-md py-xs rounded-full border border-outline-variant/30">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-md w-48" placeholder="Tìm kiếm tác phẩm..." type="text"/>
+</div>
+<div class="flex items-center gap-sm">
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_artisan_dashboard.html">notifications</a>
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_chat_negotiation.html">chat</a>
+<a class="material-symbols-outlined p-xs text-on-surface-variant hover:opacity-80 transition-all duration-300" href="./t_m_artisan_profile.html">account_circle</a>
+</div>
+</div>
+</nav>
+</header>
+<main class="pt-[88px] pb-[80px] h-screen flex flex-col md:flex-row max-w-container-max mx-auto px-gutter md:px-lg gap-md overflow-hidden">
+<!-- Sidebar: Conversation List -->
+<aside class="w-full md:w-[360px] flex flex-col bg-surface-container-low rounded-xl overflow-hidden border border-outline-variant/30">
+<div class="p-md border-b border-outline-variant/30 bg-surface-container">
+<h2 class="font-h3 text-h3 text-on-surface">Tin nhắn</h2>
+</div>
+<div class="flex-1 overflow-y-auto custom-scrollbar">
+<!-- Active Chat Item -->
+<div class="p-md flex gap-sm bg-primary-fixed/30 border-l-4 border-primary cursor-pointer transition-colors">
+<div class="relative">
+<img class="w-12 h-12 rounded-full object-cover border-2 border-primary-container" data-alt="A portrait of a skilled female artisan in a warm, sun-drenched pottery studio. She has a serene expression and soft, focused lighting hitting her face, creating a premium and trustworthy aesthetic. The background features shelves of handcrafted ceramics in earthy tones like beige and terracotta, reflecting the meticulous craftsmanship of the Tỉ Mỉ brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd5GNq2yopA8mFd76n11ACAUgggqRilJPQBYrhh9Q1dYXdbkmKDeE9bbCcxc-Rk56d01GfHZ5TzEQiBkQuAXh6P82l0bLAtdqGi5HY2AEGHZxV_hfPFenoQHoO25jCk1MkOE0zMfZGB0jh1YtaRDMYSgAliO4bqTLZdVffW48-loThblJxuJo3iNsoie3IEWc643tv_U6cnqj_T7k2eR2VnERZlsyjRTWsFTPpaBWJ92iE0_uAVDA6K2PXHLcEZT9HHrxKOi06-A"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 bg-secondary rounded-full border-2 border-white"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-on-surface truncate">Linh Weaver</span>
+<span class="text-xs text-on-surface-variant">2 phút trước</span>
+</div>
+<p class="text-sm text-on-surface-variant truncate font-medium">Mình đã gửi báo giá cập nhật cho dự án thêu lụa...</p>
+</div>
+</div>
+<!-- Chat Item 2 -->
+<div class="p-md flex gap-sm hover:bg-surface-container-high cursor-pointer transition-colors border-b border-outline-variant/10">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="A profile photo of a male woodworker with a kind smile, standing in a workshop filled with high-quality timber and traditional tools. The lighting is soft and natural, emphasizing the organic textures of the wood. The overall mood is authentic and sophisticated, consistent with a high-end creative marketplace aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfQ_7iQG8J0aL2pzo5tCyf2UGYKz1HyU8J15Dsw_OvF0Ve6dU4zbIqa18Hh7TSW_L0y93OdHvBBY5j8a3MX3LQgvDlWWcluo8QyLUmOSxUQXyj9jl79PU2WDVCpmHr__L8USvPkfCMtF9TcUSjAzVZrUOGwEzzpjqp084VhAHVO5XI0uQGDiLui_KHrs5xiRkk3Tm_KnCKs5IsMtSKz_AcP_ckx9uhb9cticU4AecgiE25FYEY-2d8i3tHxHWDvgf_sEKbVNyLDw"/>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-on-surface truncate">An Minh</span>
+<span class="text-xs text-on-surface-variant">1 giờ trước</span>
+</div>
+<p class="text-sm text-on-surface-variant truncate">Phần đế gỗ teak đã sẵn sàng để hoàn thiện.</p>
+</div>
+</div>
+<!-- Chat Item 3 -->
+<div class="p-md flex gap-sm hover:bg-surface-container-high cursor-pointer transition-colors border-b border-outline-variant/10">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Close up of a female jewelry designer wearing elegant handmade earrings. The background is a minimalist, softly lit white studio that creates a luxurious and clean atmosphere. Her expression is welcoming and professional, aligning with the premium artisan profile guidelines of the marketplace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-FTkn3wIz3tBOUHSS46LpdG6dZEkz1Cu6S5dQaOAt_O0pjdnPcajRCQlhtMixDSVvJ4JCIDBa60wUp8RcE6ArRaJ1P81Z0GLDUUJMG4-iOX6q8YZhcQyxTKqf1anYN0ocvJoueZXAV_WfIiY-Fbz1pY2rqnzOpz0pe1cIB44cpRxiRXrN_Z1e8zf2Jv2iijj2V7Xn0WkCFqpcIdV2gC34uBTYJv4bzh3EvSC5HxBt34duXhvxCkYvnkOlRC8pGW2CiFhONbp7bg"/>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-on-surface truncate">Hạnh Kim</span>
+<span class="text-xs text-on-surface-variant">Yesterday</span>
+</div>
+<p class="text-sm text-on-surface-variant truncate">Thank you for the wonderful feedback!</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Chat Window -->
+<section class="flex-1 flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 shadow-sm">
+<!-- Chat Header -->
+<header class="p-md flex items-center justify-between bg-surface/50 glass-effect border-b border-outline-variant/30">
+<div class="flex items-center gap-sm">
+<img class="w-10 h-10 rounded-full border border-primary-container" data-alt="A professional studio headshot of a female textile artist in a modern, light-filled creative space. She is surrounded by vibrant silk threads and high-end fabrics. The color palette is a mix of warm beiges and deep teals, creating a sense of calm and intentionality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMNMYyCY9ku3QvOVU7vZxwf5UzUx07brZ0xobaZZVpdIdTCseca5TC-h5jen7g6VTPsVCnwommDXnk3l1HRb4YblbfDZQfpi-I356RvZOmBsV4voVAxX0wSy-pbhUEUPohFzw_YNhujZOilfzMd90AmHornOuRIuvaf_UKqOY4Rm-AatMYuDvC7vs-4ILI0XPJi6y1G-Pho9q9LDHhKXbqEZh86-_kkh5_so5mwIPLxtiLDvVuBW50S3D0vx6GArXL84fNLWWOdg"/>
+<div>
+<h3 class="font-label-md text-on-surface">Linh Weaver</h3>
+<p class="text-xs text-secondary font-medium">Active now • Master Embroiderer</p>
+</div>
+</div>
+<a class="text-primary font-label-md text-label-md flex items-center gap-xs hover:underline decoration-2 underline-offset-4" href="./t_m_create_custom_request.html">
+<span class="material-symbols-outlined text-[20px]">description</span>
+                                        Xem tóm tắt dự án
+                </a>
+</header>
+<!-- Message History -->
+<div class="flex-1 overflow-y-auto p-md space-y-md flex flex-col custom-scrollbar bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-surface-container-low/50 to-transparent">
+<!-- System/Date Divider -->
+<div class="flex justify-center">
+<span class="px-md py-xs bg-surface-container-high rounded-full text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Today</span>
+</div>
+<!-- Artisan Message -->
+<div class="flex items-start gap-sm max-w-[80%]">
+<img class="w-8 h-8 rounded-full mt-1" data-alt="Close-up portrait of a woman with an artistic, meticulous focus, illuminated by warm, soft gallery-style lighting. The environment is clean and neutral with subtle hints of craftsmanship tools in the soft-focus background, maintaining a premium minimalist aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxh3ikTttV8c_Js_7SuhaqB4t9h1EwMOECFU5zK08GHL685pp_BzS95zRcQreMZbRBLDy88tgmQHTHeN2PeOfk5bDnAZtcihK2ozeoBnp_RLuIm6PuUVVr-5jxkTlJWawGhgw5lu9LG6y_6MbOCHHV17NJ1MDd71rzGj-zvi-vrHF4jA8bHwBAINBepyhnbbQdkfnaLqZnbbP-adMeK4mEXJtkBX_et0Z5CIqgNPHNMJj3tfDvyl8BoHL5J9eK3UzQtEHqC_9XMA"/>
+<div class="space-y-sm">
+<div class="p-md bg-surface-container-high text-on-surface rounded-2xl rounded-tl-none shadow-sm font-body-md">
+                            Hello! I've been working on the sketches for your custom silk wall hanging. I wanted to share the progress and the initial quote.
+                        </div>
+<div class="flex gap-sm">
+<div class="group relative overflow-hidden rounded-xl w-32 h-32 border border-outline-variant/30">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Detailed close-up of a hand-drawn embroidery sketch on premium textured paper. The lighting is soft and directional, highlighting the graphite strokes and the delicate paper grain. The design features intricate floral motifs with a sophisticated, modern minimalist touch, adhering to the brand's meticulous craftsmanship theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk6PMVfoZQfm9I5Kke3cjsszYooUcxzsaaKIfuCmdGt_ngeBROaMiAF_SNSr9LBHDp4QhOhxWhIKoiOiZ7daeN5i2imdbpsU8obkXX7l0bTFSuFUk2VE7b4Ai_yNH4EBS-KjcpBLnyXKJpGb9O4B0xQvV6X0bNYDDbo7VHDkxM_TkrXiiNwAVtp6k3geQWyupAfwAeinyIrKDHjhwkqwgz2wd5hRXqRwdYTlF_29EbxU8PcfF9xZfjxlJ8D2OFBcOq19vJxEapDQ"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="group relative overflow-hidden rounded-xl w-32 h-32 border border-outline-variant/30">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A curated collection of silk thread spools in a harmonious palette of dusty rose, deep teal, and warm sand. The spools are arranged on a light-colored wooden surface with soft, diffused morning light. The shot is editorial and artistic, emphasizing the high-quality materials used in the creation process." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv2bVvw6SPArOXImNSC-hdht06IVICRPKxaoYsd2he9CenZ6TEiSWosXvaIkJWSnHlBmQRTvRXYQe6c6f0Q_unbipJSJ87zLR4vQnB7cVPIr8MTwKNlw41AEdeE1TRZWHvR2IX8RRry5h89wRIFl-LXpgeBgOefPdu2z4q-r3NpyorkL4SkIuTkzrnRvDIhJzDSuUedHdobHXz0Ts5QDjOXv7UjTK4-LKcdVtDWpgYy1H3-I_3UAx5_DeiXX4629vO6WUbh62ghQ"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+</div>
+<span class="text-[10px] text-on-surface-variant px-1">10:42 AM</span>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex items-start justify-end gap-sm">
+<div class="flex flex-col items-end gap-sm max-w-[80%]">
+<div class="p-md bg-primary text-on-primary rounded-2xl rounded-tr-none shadow-md font-body-md">
+                            These look incredible, Linh! The detail in the lotus petals is exactly what I was hoping for. Can you confirm the dimensions?
+                        </div>
+<span class="text-[10px] text-on-surface-variant px-1">10:45 AM</span>
+</div>
+</div>
+<!-- Quote Card (Offer) -->
+<div class="flex items-start gap-sm max-w-[90%]">
+<img class="w-8 h-8 rounded-full mt-1" data-alt="Portrait of an artisan woman with a warm and professional demeanor. She is set against a clean, minimalist studio background that reflects high-quality production standards. The lighting is elegant and soft, highlighting the craftsmanship identity of the Tỉ Mỉ platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4ifGyyejVMlEHQG3gAEOFcPYjjJcaWpsue0LsFTPe4hcOTDyGA7JIwlP8FdIpjXw4BdDLalOdX16k3WAdqKv3vg08o4pG45UYGX4Dl7LSmCBw3XAj8lpsyu80blB4Ke9LGxCXHXeovyGHK4pjTBGeGJBgc_PBODRj3fHMUHWDJR5NDgqnLbnfRjC_Q4K4nMvH610AuYn-JyrrpF1yb-v6vDktgpv7bMH4zf0mKdfLYJGIRcEQhG8pI_Le7fkd01s5aY4GY_mWfw"/>
+<div class="w-full max-w-sm p-md bg-surface-container-lowest border-2 border-secondary/20 rounded-2xl shadow-lg space-y-md">
+<div class="flex justify-between items-start">
+<div class="bg-secondary-container text-on-secondary-container px-sm py-xs rounded-full text-[10px] font-bold tracking-wider uppercase">Official Quote</div>
+<span class="text-h3 font-h3 text-secondary">$420.00</span>
+</div>
+<div class="space-y-sm">
+<h4 class="font-label-md text-on-surface">Custom Silk Wall Hanging (30" x 45")</h4>
+<ul class="text-sm text-on-surface-variant space-y-xs">
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span> 100% Organic Mulberry Silk</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span> 45 Hours of Hand-Embroidery</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span> Solid Teak Wood Frame</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span> Estimated Delivery: Dec 15</li>
+</ul>
+</div>
+<div class="flex gap-sm pt-sm border-t border-outline-variant/30">
+<button class="flex-1 py-base px-md bg-secondary text-on-secondary rounded-xl font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all">Accept Offer</button>
+<button class="flex-1 py-base px-md border border-secondary text-secondary rounded-xl font-label-md text-label-md hover:bg-secondary-container transition-all">Counter</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Input Area -->
+<div class="p-md bg-surface border-t border-outline-variant/30">
+<div class="flex items-end gap-sm bg-surface-container rounded-2xl p-xs border border-outline-variant/50 focus-within:border-secondary transition-colors">
+<button class="p-sm text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+<button class="p-sm text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined">image</span>
+</button>
+<textarea class="flex-1 bg-transparent border-none focus:ring-0 text-on-surface py-sm resize-none min-h-[44px] max-h-32 font-body-md" placeholder="Viết tin nhắn..." rows="1"></textarea>
+<button class="m-xs w-10 h-10 bg-primary text-on-primary rounded-xl flex items-center justify-center shadow-md hover:shadow-lg active:scale-90 transition-all">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center py-base px-sm md:hidden bg-surface/90 backdrop-blur-lg shadow-[0_-4px_20px_-2px_rgba(0,106,99,0.06)] rounded-t-xl z-50">
+<a class="flex flex-col items-center justify-center text-on-surface-variant" href="./index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-label-md">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant" href="./t_m_creative_marketplace_1.html">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-label-md">Khám phá</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1" href="./t_m_chat_negotiation.html">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[10px] font-label-md">Trò chuyện</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant" href="./t_m_artisan_profile.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-label-md">Hồ sơ</span>
+</a>
+</nav>
+<!-- Footer (Desktop Only for focus) -->
+<footer class="hidden md:block bg-surface-container-low border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-lg py-md max-w-container-max mx-auto gap-md">
+<a class="font-h2 text-h2 text-primary" href="./index.html">Tỉ Mỉ</a>
+<div class="flex gap-md text-on-surface-variant text-body-md font-body-md">
+<a class="hover:text-secondary transition-colors" href="./index.html">Cam kết bền vững</a>
+<a class="hover:text-secondary transition-colors" href="./index.html">An toàn &amp; Tin cậy</a>
+<a class="hover:text-secondary transition-colors" href="./index.html">Chính sách quyền riêng tư</a>
+</div>
+<p class="text-on-surface-variant text-body-md">© 2024 Tỉ Mỉ Creative Marketplace.</p>
+</div>
+</footer>
+</body></html>
